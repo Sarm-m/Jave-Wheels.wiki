@@ -12,15 +12,15 @@ Esta wiki reúne el propósito del proyecto, los dos diagramas de diseño, los f
 
 | Página | Qué explica |
 | --- | --- |
-| [[Vision-general]] | Problema, objetivo, roles, vocabulario y alcance. |
-| [[Casos-de-uso]] | Diagrama original, actores, funciones, precondiciones y resultados. |
-| [[Modelo-de-datos]] | Diagrama original, clases, atributos, relaciones y diferencias entre diseño y código. |
-| [[Arquitectura-y-navegacion]] | Organización del proyecto, estado, componentes y rutas. |
-| [[Guia-de-usuario]] | Cómo recorrer la aplicación como pasajero y conductor. |
-| [[Instalacion-y-pruebas]] | Herramientas, compilación, APK, pruebas y comprobaciones manuales. |
-| [[Estado-y-pendientes]] | Qué funciona localmente, qué está en desarrollo y qué requiere backend. |
-| [[Galeria]] | Capturas del prototipo y explicación de cada pantalla. |
-| [[Equipo-y-contribucion]] | Reparto del equipo, coordinación y mantenimiento de la documentación. |
+| [Visión general](https://github.com/Sarm-m/Jave-Wheels/wiki/Vision-general) | Problema, objetivo, roles, vocabulario y alcance. |
+| [Casos de uso](https://github.com/Sarm-m/Jave-Wheels/wiki/Casos-de-uso) | Diagrama original, actores, funciones, precondiciones y resultados. |
+| [Modelo de datos](https://github.com/Sarm-m/Jave-Wheels/wiki/Modelo-de-datos) | Diagrama original, clases, atributos, relaciones y diferencias entre diseño y código. |
+| [Arquitectura y navegación](https://github.com/Sarm-m/Jave-Wheels/wiki/Arquitectura-y-navegacion) | Organización del proyecto, estado, componentes y rutas. |
+| [Guía de usuario](https://github.com/Sarm-m/Jave-Wheels/wiki/Guia-de-usuario) | Cómo recorrer la aplicación como pasajero y conductor. |
+| [Instalación y pruebas](https://github.com/Sarm-m/Jave-Wheels/wiki/Instalacion-y-pruebas) | Herramientas, compilación, APK, pruebas y comprobaciones manuales. |
+| [Estado y pendientes](https://github.com/Sarm-m/Jave-Wheels/wiki/Estado-y-pendientes) | Qué funciona localmente, qué está en desarrollo y qué requiere backend. |
+| [Galería](https://github.com/Sarm-m/Jave-Wheels/wiki/Galeria) | Capturas del prototipo y explicación de cada pantalla. |
+| [Equipo y contribución](https://github.com/Sarm-m/Jave-Wheels/wiki/Equipo-y-contribucion) | Reparto del equipo, coordinación y mantenimiento de la documentación. |
 
 ## Recorrido principal
 
@@ -42,7 +42,7 @@ flowchart LR
 
 La documentación se revisó el **2 de octubre de 2026**, usando el README, el documento de pendientes, los diagramas aportados por el equipo y la copia local del código, cuyo último commit consultado es **65e3c8c**. La copia local también contiene modificaciones sin commit en el flujo del conductor; se identifican como **avance local en desarrollo**.
 
-El README y el documento de pendientes describen una etapa anterior de algunos módulos. [[Estado-y-pendientes]] registra las diferencias para que una función de demostración no se confunda con una integración terminada. La wiki no publica los cambios del código de la aplicación.
+El README y el documento de pendientes describen una etapa anterior de algunos módulos. [Estado y pendientes](https://github.com/Sarm-m/Jave-Wheels/wiki/Estado-y-pendientes) registra las diferencias para que una función de demostración no se confunda con una integración terminada. La wiki no publica los cambios del código de la aplicación.
 
 ## Fuentes del repositorio
 
@@ -51,4 +51,4 @@ El README y el documento de pendientes describen una etapa anterior de algunos m
 - [Código Android](https://github.com/Sarm-m/Jave-Wheels/tree/main/app/src/main/java/com/javeriana/javewheels).
 - [Pruebas unitarias](https://github.com/Sarm-m/Jave-Wheels/tree/main/app/src/test/java/com/javeriana/javewheels).
 
-**Para presentar el proyecto:** comenzar por [[Vision-general]], seguir con [[Casos-de-uso]] y [[Modelo-de-datos]], y cerrar con [[Galeria]] y [[Estado-y-pendientes]].
+**Para presentar el proyecto:** comenzar por [Visión general](https://github.com/Sarm-m/Jave-Wheels/wiki/Vision-general), seguir con [Casos de uso](https://github.com/Sarm-m/Jave-Wheels/wiki/Casos-de-uso) y [Modelo de datos](https://github.com/Sarm-m/Jave-Wheels/wiki/Modelo-de-datos), y cerrar con [Galería](https://github.com/Sarm-m/Jave-Wheels/wiki/Galeria) y [Estado y pendientes](https://github.com/Sarm-m/Jave-Wheels/wiki/Estado-y-pendientes).
