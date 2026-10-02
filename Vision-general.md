@@ -41,4 +41,4 @@ Se puede recorrer bienvenida y acceso, cambiar de rol, registrar o editar datos 
 
 La integración debe lograr que un Wheel publicado aparezca en la búsqueda del pasajero, que una solicitud llegue al conductor y que cupos, aceptación, rechazo y cancelación se reflejen para ambos. Cuentas reales, almacenamiento compartido, ubicación y notificaciones todavía requieren trabajo. Una reserva visible no demuestra que otra persona haya recibido una solicitud.
 
-**Continuar:** [[Casos-de-uso]] · [[Guia-de-usuario]] · [[Estado-y-pendientes]].
+**Continuar:** [Casos de uso](https://github.com/Sarm-m/Jave-Wheels/wiki/Casos-de-uso) · [Guía de usuario](https://github.com/Sarm-m/Jave-Wheels/wiki/Guia-de-usuario) · [Estado y pendientes](https://github.com/Sarm-m/Jave-Wheels/wiki/Estado-y-pendientes).
